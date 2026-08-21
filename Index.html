@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahi Gupta | Off-Campus Internship Portfolio</title>
+    <style>
+        :root {
+            --primary: #1a73e8;
+            --secondary: #008075;
+            --dark: #202124;
+            --light: #f8f9fa;
+            --gray: #5f6368;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1a73e8, #0d47a1);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 2rem;
+        }
+
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .skill-box {
+            background: var(--light);
+            padding: 1rem;
+            border-left: 4px solid var(--primary);
+            border-radius: 4px;
+        }
+
+        .skill-box h3 {
+            margin-bottom: 0.5rem;
+            font-size: 1.1rem;
+        }
+
+        ul {
+            list-style-type: square;
+            margin-left: 1.5rem;
+        }
+
+        ul li {
+            margin-bottom: 0.5rem;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--primary);
+            color: white;
+            padding: 0.8rem 1.5rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn:hover {
+            background-color: #1557b0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: var(--dark);
+            color: white;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Mahi Gupta</h1>
+        <p>Aspiring Software Engineer | Off-Campus Candidate</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- About Section -->
+        <div class="card">
+            <h2>About Me</h2>
+            <p>Computer Science student driven by problem-solving and software development. Seeking off-campus job and internship opportunities at top tech organizations like <strong>Google</strong> and <strong>Microsoft</strong> in <strong>Delhi, Noida, or Lucknow</strong>.</p>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="card">
+            <h2>Technical Skills</h2>
+            <div class="grid">
+                <div class="skill-box">
+                    <h3>Programming Languages</h3>
+                    <p>C, Python</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Web Technologies</h3>
+                    <p>HTML5, CSS3 Basics</p>
+                </div>
+                <div class="skill-box">
+                    <h3>Core Concepts</h3>
+                    <p>Data Structures & Algorithms, OOPs, Testing</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Target Roles Section -->
+        <div class="card">
+            <h2>Target Domains</h2>
+            <ul>
+                <li><strong>Software Development & Engineering:</strong> System logic, core coding, and optimization.</li>
+                <li><strong>AI / ML & Data Science:</strong> Python-based data analysis and model integrations.</li>
+                <li><strong>Mobile Apps & Testing:</strong> Application testing, UI development, and debugging.</li>
+            </ul>
+        </div>
+
+        <!-- Interactive Contact Section -->
+        <div class="card" style="text-align: center;">
+            <h2>Connect With Me</h2>
+            <p style="margin-bottom: 1.5rem;">Click below to send a direct email query for hiring opportunities.</p>
+            <button class="btn" onclick="contactAlert()">Contact Candidate</button>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Mahi Gupta. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function contactAlert() {
+            alert("Thank you for viewing my profile! Please reach out via my registered email or LinkedIn.");
+        }
+    </script>
+
+</body>
+</html>
